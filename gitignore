@@ -1,0 +1,11 @@
+# LTspice generated files (re-created on every run)
+*.raw
+*.log
+*.net
+*.op.raw
+*.fft
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
